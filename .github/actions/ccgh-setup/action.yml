@@ -1,7 +1,1 @@
-name: ccgh-setup
-description: What the checks of this repository need
-runs:
-  using: composite
-  steps:
-    - run: pipx install uv==0.14.0
-      shell: bash
+name: [

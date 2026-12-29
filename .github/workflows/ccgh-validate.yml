@@ -33,4 +33,4 @@ jobs:
       - name: Set up what the checks need
         uses: ./.github/actions/ccgh-setup
 
-      - run: uv --version
+      - run: node --version

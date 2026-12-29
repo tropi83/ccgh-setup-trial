@@ -1,6 +1,6 @@
 {
   "check": [
-    "uv --version"
+    "node --version"
   ],
   "action": "Hova25/ccgh-bridge@v1",
   "language": {
