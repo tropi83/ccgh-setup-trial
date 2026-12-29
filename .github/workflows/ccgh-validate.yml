@@ -30,7 +30,4 @@ jobs:
         with:
           command: require-a-home
 
-      - name: Set up what the checks need
-        uses: ./.github/actions/ccgh-setup
-
-      - run: node --version
+      - run: uv --version
